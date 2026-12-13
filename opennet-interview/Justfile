@@ -1,0 +1,48 @@
+set windows-shell := ["powershell.exe", "-NoLogo", "-Command"]
+
+# 預設列出所有可用指令
+default:
+    @just --list
+
+# 同步 uv 虛擬環境與相依套件
+sync:
+    uv sync
+
+# 匯出 requirements.txt（與 uv.lock 同步）
+export:
+    uv export --format requirements-txt --no-hashes -o requirements.txt
+
+# 執行 pytest 測試（可附加 pytest 參數，例如：just test -k test_WAP）
+test *args:
+    uv run pytest {{args}}
+
+# 產生 Allure 3 Classic 單檔 HTML 報告（先清除舊報告避免殘留檔案）
+[windows]
+allure-gen:
+    Remove-Item -Recurse -Force -ErrorAction SilentlyContinue allure-report; allure.cmd classic ./allure-results --single-file -o ./allure-report
+
+[unix]
+allure-gen:
+    rm -rf allure-report && allure classic ./allure-results --single-file -o ./allure-report
+
+# 直接從測試結果開啟 Allure 3 Classic 報告
+[windows]
+allure-open:
+    Start-Process ./allure-report/index.html
+
+[unix]
+allure-open:
+    open ./allure-report/index.html || xdg-open ./allure-report/index.html
+
+# 產生並開啟 Allure 3 HTML 報告
+allure: allure-gen allure-open
+
+# 清理測試產生的暫存目錄（Windows PowerShell）
+[windows]
+clean:
+    Remove-Item -Recurse -Force -ErrorAction SilentlyContinue allure-results, allure-report, logs, download, .pytest_cache
+
+# 清理測試產生的暫存目錄（macOS / Linux）
+[unix]
+clean:
+    rm -rf allure-results allure-report logs download .pytest_cache

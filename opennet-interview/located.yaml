@@ -1,0 +1,7 @@
+search_icon: //div[text()='Browse' or text()='瀏覽']/..
+search_bar: //input[@placeholder='Search' or @placeholder='搜尋']
+category_link: //a[@href="/directory/category/{slug}"]
+article: //article
+streamer_card_link: //article//a[starts-with(@href, '/') and not(contains(@href, '/directory/'))]
+video_player: //video
+modal_accept_button: //*[self::button or self::a or @role='button'][contains(., 'Start Watching') or contains(., '開始觀看') or contains(., 'Keep Watching') or contains(., 'Continue Watching') or contains(., '繼續觀看') or contains(., 'Continue in browser') or contains(., 'Continue on web') or contains(., '繼續使用網頁版') or contains(., 'Accept') or contains(., '接受') or @data-a-target='player-overlay-mature-accept'] | //*[normalize-space(text())='繼續觀看' or normalize-space(text())='繼續使用網頁版' or normalize-space(text())='Keep Watching' or normalize-space(text())='Continue Watching' or normalize-space(text())='Continue in browser' or normalize-space(text())='Continue on web']

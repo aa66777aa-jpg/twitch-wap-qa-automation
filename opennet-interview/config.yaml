@@ -1,0 +1,11 @@
+# Execution mode (True for headless, False for headed; can be overridden via `pytest --headed`)
+headless: True
+
+# Mobile emulation device name in Chrome DevTools
+device_name: Pixel 7
+
+# Default explicit wait timeout (seconds)
+timeout: 30
+
+# Target URL
+twitch: https://www.twitch.tv/
