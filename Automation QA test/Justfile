@@ -37,6 +37,15 @@ allure-open:
 # 產生並開啟 Allure 3 HTML 報告
 allure: allure-gen allure-open
 
+# 產生 Allure 3 單檔 HTML 報告至根目錄 ../docs（供 GitHub Pages 部署）
+[windows]
+allure-pages:
+    Remove-Item -Recurse -Force -ErrorAction SilentlyContinue ../docs; allure.cmd classic ./allure-results --single-file -o ../docs
+
+[unix]
+allure-pages:
+    rm -rf ../docs && allure classic ./allure-results --single-file -o ../docs
+
 # 清理測試產生的暫存目錄（Windows PowerShell）
 [windows]
 clean:

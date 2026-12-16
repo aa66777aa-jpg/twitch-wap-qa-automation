@@ -2,6 +2,7 @@
 
 ![demo](demo.gif)
 
+- **線上 Allure 測試報告（GitHub Pages）**：[點此檢視 Allure 報告](https://aa66777aa-jpg.github.io/twitch-wap-qa-automation/)
 - **Allure 官方網站**：[https://allurereport.org/](https://allurereport.org/)
 
 ## 專案簡介

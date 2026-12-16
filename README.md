@@ -2,12 +2,19 @@
 
 本專案彙整 **手動測試（Manual QA Test）** 與 **自動化測試（Automation QA Test）** 兩大部分的測試文件、成果截圖與 Python 自動化測試框架範例。
 
+> **線上互動式 Allure 測試報告（GitHub Pages）**：[點此檢視 Allure 報告](https://aa66777aa-jpg.github.io/twitch-wap-qa-automation/)
+
 ---
 
 ## 專案目錄結構
 
 ```text
 twitch-wap-qa-automation/
+├── .github/
+│   └── workflows/
+│       └── pages.yml                      # GitHub Actions 自動部署 Pages workflow
+├── docs/
+│   └── index.html                         # Allure 3 單檔 HTML 測試報告（GitHub Pages 靜態頁）
 ├── README.md                              # 總覽說明文件
 ├── Manual QA test/                        # 手動測試（計算機測試報告與異常截圖）
 │   ├── Calculator Test Result.xlsx        # 計算機測試案例與結果（Excel）
@@ -53,6 +60,7 @@ twitch-wap-qa-automation/
 
 ![demo](Automation%20QA%20test/demo.gif)
 
+- **線上 Allure 測試報告**：[https://aa66777aa-jpg.github.io/twitch-wap-qa-automation/](https://aa66777aa-jpg.github.io/twitch-wap-qa-automation/)
 - **詳細專案文件**：[Automation QA test/Readme.md](Automation%20QA%20test/Readme.md)
 - **技術與測試規格書**：[Automation QA test/spec.md](Automation%20QA%20test/spec.md)
 
