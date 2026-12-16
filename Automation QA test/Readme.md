@@ -1,8 +1,7 @@
-# OpenNet AQA Home Test — WAP 自動化測試框架（uv 版）
+# Twitch WAP 自動化測試框架（uv 版）
 
 ![demo](demo.gif)
 
-- **Allure 測試報告**：[https://opennet-interview.netlify.app/](https://opennet-interview.netlify.app/)
 - **Allure 官方網站**：[https://allurereport.org/](https://allurereport.org/)
 
 ## 專案簡介
@@ -21,7 +20,7 @@
 ## 專案目錄結構
 
 ```text
-opennet-interview/
+Automation QA test/
 ├── pyproject.toml                   # uv 專案設定、相依套件與 pytest / Allure / 日誌設定
 ├── uv.lock                          # uv 鎖定相依版本檔
 ├── requirements.txt                 # 由 uv export 匯出的相依套件清單
@@ -59,7 +58,7 @@ opennet-interview/
 1. 複製專案並進入專案根目錄：
    ```bash
    git clone <repository-url>
-   cd opennet-interview
+   cd "Automation QA test"
    ```
 
 2. 使用 `uv` 同步建立虛擬環境與安裝相依套件：

@@ -13,7 +13,7 @@ twitch-wap-qa-automation/
 │   ├── Calculator Test Result.xlsx        # 計算機測試案例與結果（Excel）
 │   ├── Calculator Test Result.pdf         # 計算機測試案例與結果（PDF）
 │   └── Error Screenshot/                  # 測試異常與參考截圖（P1.png ~ P5.png）
-└── opennet-interview/                     # 自動化測試（Twitch WAP 自動化測試框架）
+└── Automation QA test/                     # 自動化測試（Twitch WAP 自動化測試框架）
     ├── Readme.md                          # 自動化測試專案詳細說明
     ├── spec.md                            # 技術與測試規格書
     ├── demo.gif                           # 本地執行測試錄影展示
@@ -51,10 +51,10 @@ twitch-wap-qa-automation/
 
 針對 **Twitch WAP（行動版網頁）** 所建置的 Python 端對端（E2E）自動化測試框架。
 
-![demo](opennet-interview/demo.gif)
+![demo](Automation%20QA%20test/demo.gif)
 
-- **詳細專案文件**：[opennet-interview/Readme.md](opennet-interview/Readme.md)
-- **技術與測試規格書**：[opennet-interview/spec.md](opennet-interview/spec.md)
+- **詳細專案文件**：[Automation QA test/Readme.md](Automation%20QA%20test/Readme.md)
+- **技術與測試規格書**：[Automation QA test/spec.md](Automation%20QA%20test/spec.md)
 
 ### 技術架構
 - **語言與套件管理**：Python >= 3.11、`uv`（`pyproject.toml` + `uv.lock`）
@@ -71,7 +71,7 @@ twitch-wap-qa-automation/
 
 ### 快速開始
 ```bash
-cd opennet-interview
+cd "Automation QA test"
 
 # 安裝相依套件並建立虛擬環境
 uv sync

@@ -1,5 +1,5 @@
 [project]
-name = "opennet-interview"
+name = "twitch-wap-qa-automation"
 version = "0.1.0"
 description = "Twitch WAP (Mobile Web) automation testing framework using Python, Selenium, pytest, Allure, and uv"
 readme = "Readme.md"
