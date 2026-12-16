@@ -1,7 +1,7 @@
 [project]
 name = "twitch-wap-qa-automation"
 version = "0.1.0"
-description = "Twitch WAP (Mobile Web) automation testing framework using Python, Selenium, pytest, Allure, and uv"
+description = "基於 Python、Selenium、pytest、Allure 與 uv 建置的 Twitch 行動版網頁自動化測試框架"
 readme = "Readme.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -13,6 +13,7 @@ dependencies = [
 ]
 
 [tool.pytest.ini_options]
+# 避免 parametrize 測試 ID 中的非 ASCII 字元被轉義為 Unicode 編碼
 disable_test_id_escaping_and_forfeit_all_rights_to_community_support = true
 testpaths = ["tests/cases"]
 addopts = [

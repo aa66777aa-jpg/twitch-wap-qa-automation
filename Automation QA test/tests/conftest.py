@@ -37,11 +37,11 @@ def create_chrome_driver(is_headless: bool) -> webdriver.Chrome:
     options = ChromeOptions()
 
     prefs = {
-        "credentials_enable_service": False,  # 禁用憑證服務，防止保存密碼提示
-        "profile.password_manager_enabled": False,  # 禁用密碼管理器
-        "profile.password_manager_leak_detection": False,  # 禁用密碼洩露檢測
+        "credentials_enable_service": False,  # 停用憑證服務，避免顯示儲存密碼提示
+        "profile.password_manager_enabled": False,  # 停用密碼管理員
+        "profile.password_manager_leak_detection": False,  # 停用密碼外洩偵測
         "download.default_directory": download_path,  # 指定下載路徑
-        "download.prompt_for_download": False,  # 下載時不彈出「另存新檔」對話框
+        "download.prompt_for_download": False,  # 下載時不顯示「另存新檔」對話框
     }
     options.add_experimental_option("prefs", prefs)
     options.add_experimental_option("mobileEmulation", {"deviceName": device_name})

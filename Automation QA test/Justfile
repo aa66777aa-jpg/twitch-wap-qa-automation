@@ -25,7 +25,7 @@ allure-gen:
 allure-gen:
     rm -rf allure-report && allure classic ./allure-results --single-file -o ./allure-report
 
-# 直接從測試結果開啟 Allure 3 Classic 報告
+# 開啟已產生的 Allure 3 Classic HTML 報告
 [windows]
 allure-open:
     Start-Process ./allure-report/index.html

@@ -23,6 +23,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
+# 建立共用 HTTP Session，並偽裝為 Pixel 7 行動裝置 User-Agent 供網站可達性檢查使用
 session = requests.Session()
 session.headers.update(
     {
@@ -77,7 +78,7 @@ def shutil_rmtree_download(path: str | Path) -> None:
 
 
 class Web:
-    """Selenium WebDriver 操作封裝類別，提供統一的顯式等待、錯誤處理與日誌紀錄。"""
+    """Selenium WebDriver 操作封裝類別，提供統一的明確等待（explicit wait）、錯誤處理與日誌紀錄。"""
 
     def __init__(self, driver: WebDriver, timeout: int = 30) -> None:
         self.driver = driver
@@ -156,7 +157,7 @@ class Web:
         logging.info("%s - click Success", description)
 
     def click(self, locator: str, timeout: int | None = None) -> None:
-        """等待元素可點擊後點擊，若被透明遮罩攔截則改用 JS 點擊。"""
+        """等待元素可點擊後點擊，若被遮罩攔截則改用 JS 點擊。"""
         try:
             element = self._wait(timeout).until(
                 EC.element_to_be_clickable((By.XPATH, locator))
@@ -297,7 +298,7 @@ class Web:
         return elements
 
     def wait_for_video_ready(self, locator: str, timeout: int = 15) -> bool:
-        """等待影片播放器元素出現並具備可播放畫面（readyState >= 2）。"""
+        """等待影片播放器元素出現並具備可播放畫面（readyState >= 2），逾時則記錄警告並回傳 False。"""
         try:
             self._wait(timeout).until(
                 EC.presence_of_element_located((By.XPATH, locator))
@@ -369,13 +370,13 @@ class Web:
             return False
 
     def actions_move_to_element(self, locator: str) -> None:
-        """將鼠標移到元素上（hover）。"""
+        """將滑鼠游標移到元素上（hover）。"""
         element = self.wait_for_visible(locator)
         ActionChains(self.driver).move_to_element(element).perform()
         logging.info("%s - actions_move_to_element Success", locator)
 
     def actions_click(self, locator: str) -> None:
-        """將鼠標移到元素上並點擊。"""
+        """將滑鼠游標移到元素上並點擊。"""
         element = self.wait_for_visible(locator)
         ActionChains(self.driver).move_to_element(element).click().perform()
         logging.info("%s - actions_click Success", locator)

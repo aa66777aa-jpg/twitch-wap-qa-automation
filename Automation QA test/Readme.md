@@ -78,16 +78,16 @@ Automation QA test/
 ### `config.yaml`
 控制測試執行時的環境參數：
 ```yaml
-# Execution mode (True for headless, False for headed; can be overridden via `pytest --headed`)
+# 執行模式（True 為無頭模式，False 為顯示瀏覽器視窗；可透過 `pytest --headed` 覆寫）
 headless: True
 
-# Mobile emulation device name in Chrome DevTools
+# Chrome DevTools 行動裝置模擬器名稱
 device_name: Pixel 7
 
-# Default explicit wait timeout (seconds)
+# 預設明確等待逾時時間（秒）
 timeout: 30
 
-# Target URL
+# 目標測試網址
 twitch: https://www.twitch.tv/
 ```
 - 若要在本地觀看 Chrome 行動模擬器的實際執行畫面，可直接執行 `uv run pytest --headed`（或將 `headless` 設為 `False`）。若需在 teardown 時暫停除錯，可額外加上 `--debug-pause`。

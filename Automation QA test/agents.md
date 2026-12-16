@@ -40,7 +40,7 @@
    - 禁止在測試檔案中寫死網址或環境開關，應統一從 `tests/common.py` 載入的 `config` 讀取。
 
 4. **透過 `Web` 封裝類別操作瀏覽器（`tests/selenium_tools.py`）**
-   - 所有瀏覽器互動應透過 `Web` 提供的方法（`get`、`click`、`click_element`、`click_if_present`、`send_keys`、`execute_script`、`wait_for_page_load`、`wait_for_video_ready`、`screenshot` 等）執行，以確保一致的 `WebDriverWait` 顯式等待與日誌記錄。
+   - 所有瀏覽器互動應透過 `Web` 提供的方法（`get`、`click`、`click_element`、`click_if_present`、`send_keys`、`execute_script`、`wait_for_page_load`、`wait_for_video_ready`、`screenshot` 等）執行，以確保一致的 `WebDriverWait` 明確等待與日誌記錄。
    - 避免在測試案例中直接使用 `from ... import *` 或直接呼叫 `self.driver`。
 
 5. **將 UI 流程封裝在 `tests/common.py`（或 Page Objects）**

@@ -83,6 +83,9 @@ class CategoryPage:
         before_url = web.get_current_url()
         links = web.find_elements(located["streamer_card_link"])
 
+        # 兩階段篩選目前視窗內的實況主連結：
+        # 1. 優先挑選頂端完整進入視窗範圍的元素
+        # 2. 若無則退而求其次，挑選部分可見的元素
         in_viewport = web.execute_script(
             """
             const elements = arguments[0];
@@ -104,6 +107,7 @@ class CategoryPage:
             links,
         )
 
+        # 若視窗內皆找不到符合條件的連結，則退回清單中的第一個元素
         target = in_viewport if in_viewport is not None else links[0]
         web.execute_script("arguments[0].scrollIntoView({block: 'center'});", target)
         web.click_element(target, description="visible streamer link")

@@ -1,7 +1,14 @@
+# 導覽列「瀏覽」／搜尋入口按鈕（相容中英文介面）
 search_icon: //div[text()='Browse' or text()='瀏覽']/..
+# 搜尋輸入框（相容中英文介面）
 search_bar: //input[@placeholder='Search' or @placeholder='搜尋']
+# 搜尋建議中的遊戲分類連結（支援透過 {slug} 參數化代入）
 category_link: //a[@href="/directory/category/{slug}"]
+# 分類頁中的實況主卡片區塊
 article: //article
+# 實況主卡片連結（排除導向 /directory/ 的分類連結）
 streamer_card_link: //article//a[starts-with(@href, '/') and not(contains(@href, '/directory/'))]
+# 影片播放器元素
 video_player: //video
+# 常見可選彈窗的確認／關閉按鈕（涵蓋成熟內容提示、引導開啟 App、Cookie 同意等中英文按鈕）
 modal_accept_button: //*[self::button or self::a or @role='button'][contains(., 'Start Watching') or contains(., '開始觀看') or contains(., 'Keep Watching') or contains(., 'Continue Watching') or contains(., '繼續觀看') or contains(., 'Continue in browser') or contains(., 'Continue on web') or contains(., '繼續使用網頁版') or contains(., 'Accept') or contains(., '接受') or @data-a-target='player-overlay-mature-accept'] | //*[normalize-space(text())='繼續觀看' or normalize-space(text())='繼續使用網頁版' or normalize-space(text())='Keep Watching' or normalize-space(text())='Continue Watching' or normalize-space(text())='Continue in browser' or normalize-space(text())='Continue on web']
