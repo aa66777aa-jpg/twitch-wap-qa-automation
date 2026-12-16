@@ -1,13 +1,13 @@
-# OpenNet-Interview
+# QA Manual Testing & Twitch WAP Automation
 
-本專案為 **OpenNet QA 面試作業（Home Test）** 彙整倉庫，包含 **手動測試（Manual QA Test）** 與 **自動化測試（Automation QA Test）** 兩大部分的測試文件、成果截圖與自動化測試框架。
+本專案彙整 **手動測試（Manual QA Test）** 與 **自動化測試（Automation QA Test）** 兩大部分的測試文件、成果截圖與 Python 自動化測試框架範例。
 
 ---
 
 ## 專案目錄結構
 
 ```text
-OpenNet-Interview/
+twitch-wap-qa-automation/
 ├── README.md                              # 總覽說明文件
 ├── Manual QA test/                        # 手動測試（計算機測試報告與異常截圖）
 │   ├── Calculator Test Result.xlsx        # 計算機測試案例與結果（Excel）
@@ -17,7 +17,6 @@ OpenNet-Interview/
     ├── Readme.md                          # 自動化測試專案詳細說明
     ├── spec.md                            # 技術與測試規格書
     ├── demo.gif                           # 本地執行測試錄影展示
-    ├── HQA_Home_test-auto.pdf             # 原始 AQA Home Test 題目說明書
     ├── pyproject.toml                     # uv 專案設定、相依套件與 pytest / Allure 設定
     ├── uv.lock                            # uv 鎖定相依版本檔
     ├── requirements.txt                   # 相依套件清單
@@ -54,7 +53,6 @@ OpenNet-Interview/
 
 ![demo](opennet-interview/demo.gif)
 
-- **線上 Allure 測試報告**：[https://opennet-interview.netlify.app/](https://opennet-interview.netlify.app/)
 - **詳細專案文件**：[opennet-interview/Readme.md](opennet-interview/Readme.md)
 - **技術與測試規格書**：[opennet-interview/spec.md](opennet-interview/spec.md)
 
