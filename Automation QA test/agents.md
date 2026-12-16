@@ -4,7 +4,7 @@
 
 ## 1. 專案背景
 
-- **專案目標**：維護並擴充基於 **uv + Python + Selenium + pytest + Allure** 的 **Twitch WAP（行動版網頁）自動化測試框架**，原始需求來自 OpenNet AQA Home Test（`HQA_Home_test-auto.pdf`）。
+- **專案目標**：維護並擴充基於 **uv + Python + Selenium + pytest + Allure** 的 **Twitch WAP（行動版網頁）自動化測試框架**。
 - **核心要求**：所有 WAP 測試**必須**在 **Google Chrome 行動裝置模擬器**（目前設定為 `Pixel 7`）下執行，不可改為一般桌面版模式。
 
 ---
