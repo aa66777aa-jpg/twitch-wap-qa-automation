@@ -29,7 +29,6 @@ Automation QA test/
 ├── config.yaml                      # 執行環境設定（headless 模式、模擬裝置、逾時與目標網址）
 ├── located.yaml                     # 集中管理的 XPath 元素定位器
 ├── demo.gif                         # 本地執行測試的錄影展示
-├── HQA_Home_test-auto.pdf           # 原始 AQA Home Test 題目說明書
 ├── Readme.md                        # 專案說明文件
 ├── spec.md                          # 技術與測試規格書
 ├── agents.md                        # AI Agent 與協作者開發規範

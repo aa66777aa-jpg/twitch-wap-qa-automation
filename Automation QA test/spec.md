@@ -1,4 +1,4 @@
-# 技術與測試規格書 — Home Test AQA（WAP 測試）
+# 技術與測試規格書 — Twitch WAP 自動化測試
 
 ## 1. 目的與範圍
 
